@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jagatheeswaran S | Designer Portfolio</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <div>
+        <h1>JAGATHEESWARAN S.</h1>
+        <p>B.Sc (Information Technology) Student & Aspiring Designer</p>
+      </div>
+      <img src="https://ui-avatars.com/api/?name=Jagatheeswaran+S.&background=4F8A8B&color=fff&size=120" alt="Profile" class="profile-img">
+    </div>
+  </header>
+  <section class="about">
+    <h2>About Me</h2>
+    <div class="about-flex">
+      <ul>
+        <li><strong>Register No:</strong> 2426J1600</li>
+        <li><strong>NMID:</strong> 0FBF44013B052B69A3C4133CF257B840</li>
+        <li><strong>Department:</strong> B.Sc (Information Technology)</li>
+        <li><strong>College:</strong> Dr. R. V. Arts and Science College</li>
+        <li><strong>University:</strong> Bharathiyar University</li>
+      </ul>
+      <p>
+        Hello! I am <b>Jagatheeswaran S.</b>, a passionate IT student with an eye for design and creativity. I enjoy blending technology and visual storytelling to create user-friendly digital products. My academic projects and personal interests span web development, UI/UX design, and branding. I am always eager to learn and explore new trends in the tech and design world.
+      </p>
+    </div>
+  </section>
+  <section class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project card">
+        <div class="project-icon">🎨</div>
+        <h3>Brand Identity for Create Logo</h3>
+        <p>
+          Designed a complete brand system for a tech startup, including a unique logo, color palette, and typography guidelines. The process involved competitor research, brainstorming, digital sketching, and final vectorization using Adobe Illustrator. The outcome was a modern, memorable brand identity that resonated with the target audience.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">📱</div>
+        <h3>Mobile UI for Figma</h3>
+        <p>
+          Crafted a mobile app UI/UX for a fintech product in Figma. Focused on intuitive navigation, engaging visuals, and accessibility. Created interactive prototypes for user testing and iterated based on feedback, resulting in increased user satisfaction and usability.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">💻</div>
+        <h3>Personal Portfolio Website</h3>
+        <p>
+          Developed a responsive personal portfolio website using HTML, CSS, and JavaScript to showcase academic and design projects. The site features smooth navigation, project galleries, and a custom contact form. This project strengthened my front-end development skills and web accessibility awareness.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🛒</div>
+        <h3>E-commerce Website Mockup</h3>
+        <p>
+          Designed UI mockups for an online store using Figma. Focused on seamless user flow, product discovery, and checkout experience. Incorporated modern e-commerce features like wishlists, reviews, and personalized recommendations, receiving positive feedback from mentors and peers.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🗂️</div>
+        <h3>Student Management System</h3>
+        <p>
+          Created a student management system as a mini project using PHP and MySQL. Enabled efficient management of student data, including enrollment, grades, and attendance. Developed user-friendly dashboards for students, faculty, and administrators.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">📢</div>
+        <h3>Event Poster Design</h3>
+        <p>
+          Designed promotional posters for college events using Adobe Photoshop and Illustrator. Emphasized visual hierarchy, branding, and clear messaging. These posters attracted high student engagement and participation in events.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🌦️</div>
+        <h3>Weather App UI</h3>
+        <p>
+          Developed a weather application interface prototype with real-time data integration and engaging weather visualizations. Focused on clean layout, easy readability, and dynamic icons for various weather conditions.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">📚</div>
+        <h3>Online Library System</h3>
+        <p>
+          Built an online library management system using Python and Flask. Features include user authentication, book search, borrowing history, and admin controls for inventory management. This project improved my full-stack development and database management skills.
+        </p>
+      </div>
+      <!-- Related and Additional Projects -->
+      <div class="project card">
+        <div class="project-icon">🖼️</div>
+        <h3>Photo Gallery Web App</h3>
+        <p>
+          Created a stylish and responsive photo gallery web application using JavaScript and CSS Grid. Integrated lightbox effects and category filters for enhanced user experience. The project highlights my skills in front-end design and interactive UI components.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">📝</div>
+        <h3>Blog Platform UI Kit</h3>
+        <p>
+          Designed a modern blog platform UI kit in Figma featuring article cards, author profiles, and comment sections. The kit is optimized for mobile and desktop, focusing on readability and clean layouts.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🖥️</div>
+        <h3>Responsive Admin Dashboard</h3>
+        <p>
+          Developed a responsive admin dashboard template using Bootstrap. The dashboard includes charts, tables, and user management modules, showcasing data visualization and UI structuring abilities.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🔒</div>
+        <h3>Secure Login System</h3>
+        <p>
+          Built a secure login and registration system using PHP and MySQL with password hashing and input validation. Focused on user authentication best practices and form usability.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🧑‍💻</div>
+        <h3>Portfolio for Designers Workshop</h3>
+        <p>
+          Conducted a workshop for peers on creating portfolios using HTML and CSS. Guided participants through building their own portfolio sites and shared best practices in web design.
+        </p>
+      </div>
+      <div class="project card">
+        <div class="project-icon">🗃️</div>
+        <h3>Document Management Tool</h3>
+        <p>
+          Developed a digital document management tool for academic use. The software allows for uploading, categorizing, and searching documents efficiently, improving organizational workflow.
+        </p>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <p>Contact: <a href="mailto:wjagathees816@gmail.com">wjagathees816@gmail.com</a></p>
+    <p>Thanks for visiting my portfolio! Connect with me to collaborate on exciting design and tech projects.</p>
+  </footer>
+</body>
+</html>
